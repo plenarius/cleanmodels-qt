@@ -9,6 +9,12 @@ releases:
 checksums:
   app: [SHA256SUMS.txt]
   cli: [SHA256SUMS.txt]
+related:
+  # The Vault page's Related projects, in order: our other tools.
+  - ["CleanModels3", "https://neverwintervault.org/project/nwn1/other/cleanmodels3"]
+  - ["NWN Landscaper", "https://neverwintervault.org/project/nwnee/other/tool/nwn-landscaper"]
+  - ["NWN Bake", "https://neverwintervault.org/project/nwnee/other/tool/nwn-bake"]
+  - ["NUI Designer", "https://neverwintervault.org/project/nwnee/other/tool/nui-designer"]
 files:
   - {release: app, asset: cleanmodels-qt-windows-amd64.zip, upload_as: "cleanmodels-qt-{{app}}-windows-amd64.zip", label: GUI Windows AMD64}
   - {release: app, asset: cleanmodels-qt-macos.zip, upload_as: "cleanmodels-qt-{{app}}-macos.zip", label: GUI MacOS}
