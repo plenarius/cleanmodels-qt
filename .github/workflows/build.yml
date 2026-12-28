@@ -134,7 +134,8 @@ jobs:
             windows-amd64)
               fetch_asset cleanmodels-windows-amd64.zip
               cd cli-bundle
-              unzip -o cleanmodels-windows-amd64.zip
+              # The runner image has no unzip; Windows' own tar reads zips (Git's doesn't).
+              "${SYSTEMROOT}/System32/tar.exe" -xf cleanmodels-windows-amd64.zip
               mv cleanmodels-windows-amd64.exe cleanmodels.exe
               ;;
             linux-*)
